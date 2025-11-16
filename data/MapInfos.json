@@ -1,0 +1,18 @@
+[
+null,
+{"id":1,"expanded":true,"name":"Lost Forest","order":1,"parentId":0,"scrollX":1238.7272727272727,"scrollY":1633.6363636363637},
+{"expanded":true,"id":2,"name":"Desa Senjata","order":8,"parentId":1,"scrollX":1353.818181818182,"scrollY":814.909090909091},
+{"expanded":true,"id":3,"name":"Stone Cave","order":14,"parentId":0,"scrollX":819,"scrollY":831.5},
+{"id":4,"expanded":false,"name":"Tempat Mancing","order":7,"parentId":1,"scrollX":676.909090909091,"scrollY":451.6363636363637},
+{"id":5,"expanded":true,"name":"Hutan Istana","order":9,"parentId":1,"scrollX":1353.818181818182,"scrollY":865.0909090909091},
+{"id":6,"expanded":false,"name":"Easter EGG","order":10,"parentId":5,"scrollX":1239.8181818181818,"scrollY":1368},
+{"id":7,"expanded":true,"name":"Lantai 1 Istana","order":13,"parentId":8,"scrollX":1353.818181818182,"scrollY":814.909090909091},
+{"id":8,"expanded":true,"name":"Lantai 2 Istana","order":12,"parentId":9,"scrollX":1371.2727272727273,"scrollY":1105.0909090909092},
+{"id":9,"expanded":true,"name":"Halaman Istana","order":11,"parentId":5,"scrollX":1353.818181818182,"scrollY":814.909090909091},
+{"id":10,"expanded":true,"name":"Tempat Belanja","order":2,"parentId":1,"scrollX":1371.2727272727273,"scrollY":991.6363636363636},
+{"id":11,"expanded":false,"name":"House 1","order":3,"parentId":10,"scrollX":1353.818181818182,"scrollY":814.909090909091},
+{"id":12,"expanded":false,"name":"Armor Shop","order":6,"parentId":10,"scrollX":496.4,"scrollY":374},
+{"id":13,"expanded":true,"name":"Abandoned House","order":4,"parentId":10,"scrollX":628.5,"scrollY":394.5},
+{"id":14,"expanded":false,"name":"Bar","order":5,"parentId":10,"scrollX":1216.5,"scrollY":721.5},
+{"id":15,"expanded":false,"name":"World 2","order":15,"parentId":3,"scrollX":2268,"scrollY":2001.818181818182}
+]
